@@ -1,0 +1,101 @@
+.App {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 
+'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', 
+    sans-serif;
+
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+.header {
+  width: 100%;
+  height: 10vh;
+  background-color: rgb(56, 56, 56);
+}
+
+.nav__link {
+  color:whitesmoke;
+  font-weight: 500;
+  font-size: large;
+  text-decoration: none;
+  transition: 0.5s;
+}
+
+.nav__link:hover {
+  transform: scale(1.05);
+}
+
+.site-navigation {
+  margin-left: 5rem;
+  margin-right: 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 10vh;
+}
+
+.exclusive__article {
+  color: whitesmoke;
+  font-size: xx-large;
+  font-weight: 700;
+  margin-left: 5rem;
+  margin-top: 5rem;
+  margin-right: 2rem;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 3s ease-out;
+}
+
+.exclusive__article.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.exc {
+  display: flex;
+  width: auto;
+  flex-direction: row;
+  gap: 7rem;
+}
+
+.specialseries {
+  margin-left: 5rem;
+  margin-right: 2rem;
+}
+.specialseries__header {
+  color: whitesmoke;
+  margin-left: 29rem;
+  margin-top: 10rem;
+  margin-bottom: 5rem;
+  font-size: 64px;
+}
+
+.special__image {
+  height: 350px;
+}
+
+.special__text {
+  color: whitesmoke;
+  font-size: xx-large;
+  font-weight: 500;
+}
+
+.special__salon {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
+}
+
+.special__exterior {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
+}
